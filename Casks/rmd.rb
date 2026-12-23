@@ -1,6 +1,6 @@
 cask "rmd" do
-  version "0.1.0"
-  sha256 "d13cd52eb0b49df2ffd6658086b200f1eab17a38d3d8b1858a76c1ee8fddddf8"
+  version "0.1.1"
+  sha256 "c192991a0a9c27c1a234bc435f749be4c9dde1dc7d959c0b649b6d1cea8c65b5"
 
   url "https://github.com/a8nhy6c/rmd_app/releases/download/v#{version}/RMD-#{version}.zip"
   name "RMD"
